@@ -1,0 +1,638 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: "inter",sans-serif;
+}
+:root{
+    /*  rgb(255, 111, 0) */
+    --mainColor:#C47BE4;
+    --secondColor:white;
+    --mainBgC:black;
+}
+html {
+    scroll-padding-top: 210px;
+}
+
+body{
+    background-color:var(--mainBgC) !important;
+    padding: 15% 7% 0 7%;
+}
+@media screen and (max-width:549px){
+    body{
+        padding-top: 35%;
+    }}
+
+nav{
+    background-color: var(--mainBgC) !important;
+    color: white ;
+    font-size: 1.5em ;
+}
+nav ul{
+    margin-right: 7%;
+}
+nav li a{
+    color: white !important;
+    transition: all 1s;
+}
+nav li a:hover{
+    color: var(--mainColor) !important;
+    scale: 1.1;
+}
+#logo{
+    margin-left: 7%;
+    font-size:1.5em;
+    font-family: "Dancing Script", cursive;
+    font-weight: bold;
+    transition: all 1s;
+
+    background-image: url(imgs/American-Wisteria.jpg);
+    background-clip: text;
+    color: transparent;
+    animation: img 20s linear infinite;
+}
+#logo:hover{
+    cursor: pointer;
+    scale: 1.1;
+}
+nav button{
+    margin-right: 7%;
+}
+@media screen and (max-width:991px){
+    nav ul li a{
+        margin-left: 7%;
+    }
+}
+@media screen and (max-width:400px){
+    nav{
+        font-size: 1.2em;
+    }
+    nav ul{
+    margin-right: 0;
+}
+    #logo{
+        margin-left: 0;
+        font-size: 1.2em;
+    }
+    #logo img{
+        width: 50px;
+        height: 50px;
+    }
+}
+/* header section */
+.header{
+    padding: 5% 0;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    margin-bottom: 10%;
+}
+.header .text{
+    width: 500px;
+    display: flex;
+    flex-flow: column wrap;
+    justify-content: center;
+}
+.header .text .text1{
+    font-size: 30px;
+    font-weight: bold;
+    color: rgb(132, 130, 130);
+}
+.header .text .text2{
+    font-size: 60px;
+    font-weight: bold;
+    color: var(--mainColor);
+}
+.header .text .text3{
+    font-size: 40px;
+    font-weight: bold;
+    color: var(--secondColor);
+}
+.header .text .text3::after{
+    content: "Frontend Developer";
+    background-image: url(imgs/download.jfif);
+    background-clip: text;
+    color: transparent;
+    animation: img 20s linear infinite , wordss 7s linear infinite;
+}
+.header .text .text4{
+    font-size: 20px;
+    color: rgb(132, 130, 130);
+}
+.header .text .icons a i{
+    color: var(--mainColor);
+    font-size: 50px;
+    transition: all 1s;
+}
+.header .text .icons a i:hover{
+    color: var(--secondColor);
+    scale: 1.2;
+}
+.header .img{
+    background-color:var(--mainColor);
+    border-radius: 50%;
+    width: 410px;
+    height: 410px;
+    display: flex;
+    justify-content: center;
+    align-items: center ;
+    transition: all 1s;
+}
+.header .img:hover{
+    scale: 1.1;
+}
+.header .img img{
+    width: 100%;
+    height: 100%;
+    border-radius: 50%;
+
+}
+@media screen  and (max-width:1046px){
+    .header .text{
+    width: 400px;
+    }
+    .header .text .text1{
+        font-size: 25px;
+    }
+    .header .text .text2{
+        font-size: 50px;
+    }
+    .header .text .text3{
+        font-size: 30px;
+    }
+    .header .text .text4{
+        font-size: 15px;
+    }
+    .header .text .icons a i{
+        font-size: 40px;
+    }
+}
+@media screen and (max-width:991px){
+    .header .text{
+    width: 100%;
+    align-items: center;
+    text-align: center;
+}
+    .header .text .text1{
+        font-size: 30px;
+    }
+    .header .text .text2{
+        font-size: 60px;
+    }
+    .header .text .text3{
+        font-size: 40px;
+    }
+    .header .text .text4{
+        font-size: 20px;
+    }
+    .header .text .icons a i{
+        font-size: 50px;
+    }
+    .header .img{
+        margin: 10% auto;
+    
+}
+}
+@media screen and (max-width:549px){
+    .header .text .text1{
+        font-size: 20px;
+    }
+    .header .text .text2{
+        font-size: 40px;
+    }
+    .header .text .text3{
+        font-size: 20px;
+    }
+    .header .text .text4{
+        font-size:15;
+    }
+    .header .text .icons a i{
+        font-size: 50px;
+    }
+    .header .img{
+    width: 350px;
+    height: 350px;
+}
+.header .img img{
+    width: 100%;
+    height: 100%;
+}
+}
+@media screen and (max-width:400px){
+    .header .text .icons a i{
+        font-size: 40px;
+    }
+    .header .text .text1{
+        font-size: 20px;
+    }
+    .header .text .text2{
+        font-size: 30px;
+    }
+    .header .text .text3{
+        font-size: 20px;
+    }
+    .header .text .text4{
+        font-size:15;
+    }
+    .header .img{
+    width: 250px;
+    height: 250px;
+    }
+    .header .img img{
+        width: 100%;
+        height: 100%;
+    }
+}
+/* about section */
+.about{
+    padding: 30px;
+    background-color: black;
+    box-shadow: rgba(117, 116, 116, 0.35) 0px 5px 15px;
+    display: flex;
+    flex-flow: column wrap;
+    justify-content: center;
+}
+.about .text1{
+    font-size: 30px;
+    font-weight: bold;
+    color: rgb(132, 130, 130);
+}
+.about  .text2{
+    font-size: 50px;
+    font-weight: bold;
+    color: var(--mainColor);
+}
+.about  .text3{
+    font-size: 30px;
+    font-weight: bold;
+    color: var(--secondColor);
+}
+.about  .text4{
+    font-size: 20px;
+    color: rgb(132, 130, 130);
+}
+.jobs{
+    color: var(--secondColor);
+    width: 60%;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+}
+.jobs i{
+    color: var(--mainColor);
+    font-size: 30px;
+}
+.about a{
+    text-decoration: none;
+    background-color: var(--mainColor);
+    color: var(--secondColor);
+    padding: 20px 40px;
+    width: fit-content;
+    border-radius: 20px;
+    font-weight: bold;
+    font-size: 20px;
+    margin-top: 20px;
+    transition: all 1s;
+}
+.about  a:hover{
+    background-color: var(--secondColor);
+    color: var(--mainColor);
+    scale: 1.1;
+}
+
+@media screen and (max-width:549px){
+.about {
+    text-align: center;
+    width: 100%;
+}
+.about  .text1{
+    font-size: 20px;
+}
+.about  .text2{
+    font-size: 22px;
+}
+.about  .text3{
+    font-size: 20px;
+}
+.about  .text4{
+    font-size: 15px;
+}
+.jobs{
+    width: 100%;
+}
+.jobs i{
+    font-size: 20px;
+}
+.about  a{
+    margin: 20px auto;
+}
+}
+@media screen and (max-width:400px){
+.about  a{
+    padding: 10px 20px;
+    margin: 20px auto;
+}
+.jobs{
+    justify-content: center;
+}
+}
+
+/* services  */
+.services-parent{
+    width: 100%;
+    padding-top: 8% ;
+}
+.services-parent h1{
+    text-align: center;
+    font-size: 50px;
+    color: var(--mainColor);
+    margin-bottom: 5%;
+}
+.services-parent h1 span{
+    color: var(--secondColor);
+}
+.services{
+    width: 100%;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+}
+.services div{
+    width: 30%;
+    padding: 40px;
+    margin-bottom: 5%;
+    text-align: center;
+    box-shadow: rgba(202, 204, 207, 0.25) 0px 4px 8px -2px, rgba(135, 136, 137, 0.08) 0px 0px 0px 1px;
+}
+.services div i{
+    font-size: 60px;
+    color: var(--mainColor);
+    transition: all 1s;
+}
+.services div i:hover{
+    color: var(--secondColor);
+    rotate: 20deg;
+}
+.services div h2{
+    color: var(--secondColor);
+    margin: 30px 0;
+}
+.services div p{
+    color: rgb(132, 130, 130);
+    margin-bottom: 30px;
+}
+.services div a{
+    text-decoration: none;
+    background-color: var(--mainColor);
+    padding: 10px 30px;
+    border-radius: 0px 20px;
+    color: var(--mainBgC); 
+    transition: all 1s;
+}
+.services div a:hover{
+    color: var(--mainColor);
+    background-color: var(--secondColor);
+    border-radius: 20px 0;
+
+}
+
+@media screen  and (max-width:1046px){
+.services div{
+    width: 45%;
+}
+}
+@media screen and (max-width:991px){
+.services{
+    justify-content: center;
+}
+.services div{
+    width: 80%;
+}
+}
+@media screen and (max-width:549px){
+.services-parent h1{
+    font-size: 25px;
+}
+.services div{
+    width: 90%;
+    margin-bottom: 40px;
+}
+.services div i{
+    font-size: 40px;
+}
+.services div h2{
+    font-size: 25px
+}
+}
+/* projects */
+.projects-parent{
+    padding-top: 100px;
+}
+
+.projects-parent h1{
+    text-align: center;
+    font-size: 50px;
+    color: var(--mainColor);
+    margin-bottom: 8%;
+}
+.projects-parent h1 span{
+    color: var(--secondColor);
+}
+.project{
+    width: 100%;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    margin-bottom: 10%;
+}
+.project .img{
+    width: 30%;
+    padding: 40px;
+    text-align: center;
+    background-color: var(--mainColor);
+    border-radius: 0 20px;
+    transition: all 2s;
+}
+.project .img:hover{
+    border-radius: 20px 0;
+}
+.project .img img{
+    width: 90%;
+    transition: all 2s;
+    border-radius: 0 20px;
+}
+.project .img img:hover{
+    scale: 1.1;
+    border-radius: 20px 0px;
+
+}
+.project .text{
+    width: 40%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+.project .text h2{
+    color: var(--mainColor);
+}
+.project .text p{
+    color: var(--secondColor);
+    margin: 30px 0;
+}
+.project .text a{
+    text-decoration: none;
+    color: var(--mainBgC);
+    font-weight: bold;
+    background-color: var(--mainColor);
+    padding: 10px 20px;
+    border-radius: 0 20px;
+    transition: all 1s;
+}
+.project .text a:hover{
+    color: var(--mainColor);
+    background-color: var(--secondColor);
+    border-radius: 20px 0;
+}
+.project .text .repo-link{
+    margin-left: 20px;
+}
+
+@media screen and (max-width:991px){
+.project{
+    justify-content: center;
+}
+.project .img{
+    width: 80%;
+}
+.project .text{
+    width: 80%;
+    margin: 40px 0;
+}
+}
+@media screen and (max-width:549px){
+.projects-parent h1{
+    font-size: 30px;
+}
+.project .text h2{
+    font-size: 28px;
+}
+.project .text p{
+    font-size: 20px;
+}
+}
+@media screen and (max-width:400px){
+.projects-parent h1{
+    font-size: 20px;
+    margin-bottom: 60px;
+}
+.project .text h2{
+    font-size: 20px;
+}
+.project .text p{
+    font-size: 15px;
+    margin: 10px 0;
+}
+.project{
+    justify-content: center;
+    margin-bottom: 25%;
+}
+.project .img{
+    width: 90%;
+    padding: 10px;
+}
+.project .text .repo-link{
+    margin-left:auto;
+}
+.project .text a{
+    display: block;
+    width: fit-content;
+    margin: 20px auto;
+
+}
+.project .img img{
+    width: 80%;
+}
+.project .text{
+    width: 90%;
+    margin: 40px 0;
+}
+}
+/* footer */
+.footer{
+    border-top: 4px solid var(--mainColor);
+    padding: 40px 0;
+    display: flex;
+    justify-content: space-between;
+}
+.footer .footer-info h3{
+    color: var(--mainColor);
+    font-size: 30px;
+}
+.footer .footer-info i{
+    color: var(--mainColor);
+    font-size: 20px;
+}
+.footer .footer-info p{
+    color: var(--secondColor);
+}
+.footer .footer-social a i{
+    color: var(--secondColor);
+    font-size: 40px;
+    margin-bottom: 30px;
+    transition: all 1s;
+}
+.footer .footer-social a i:hover{
+    color: var(--mainColor);
+    scale: 1.2;
+}
+.footer .footer-social p{
+    color:rgb(126, 126, 123);
+}
+@media screen and (max-width:991px){
+.footer{
+    flex-direction: column;
+    text-align: center;
+}
+}
+@media screen and (max-width:400px){
+.footer{
+    padding: 20px;
+}
+.footer .footer-info h3{
+    font-size: 20px;
+}
+.footer .footer-info i{
+    font-size: 15px;
+}
+.footer .footer-info p{
+    font-size:15px ;
+}
+.footer .footer-social a i{
+    font-size: 30px;
+}
+}
+
+/* animations */
+@keyframes img {
+    to{
+        background-position-x:-500px ;
+    }
+}
+@keyframes wordss {
+    0%,20%{
+        content: "Frontend Developer";
+    }
+    21%,40%{
+        content: "Backend Developer";
+    }
+    41%,60%{
+        content: "Full stack Developer";
+    }
+    61%,80%{
+        content: "Programming Instructor";
+    }
+    81%,100%{
+        content: "Frontend Instructor";
+    }
+}
